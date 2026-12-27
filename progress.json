@@ -2,26 +2,26 @@
   "cdn": {
     "name": "Nanoo CDN",
     "url": "https://cdn.nanoolabs.dev",
-    "percent": 85
+    "percent": 92
   },
   "webrings": {
     "name": "Nanoo Webrings",
     "url": "https://webrings.nanoolabs.dev",
-    "percent": 90
+    "percent": 14
   },
   "kaomoji": {
     "name": "Nanoo Kaomoji",
-    "url": "https://github.com/nanoolabs/kaomoji",
-    "percent": 87
+    "url": "https://github.com/nanoolabs/packages/tree/main/packages/kaomoji",
+    "percent": 90
   },
   "css": {
     "name": "Nanoo CSS",
-    "url": "https://github.com/nanoolabs/css",
+    "url": "https://github.com/nanoolabs/packages/tree/main/packages/css",
     "percent": 100
   },
   "og": {
     "name": "Nanoo OG",
-    "url": "https://github.com/nanoolabs/og",
-    "percent": 72
+    "url": "https://github.com/nanoolabs/packages/tree/main/packages/og",
+    "percent": 76
   }
 }
