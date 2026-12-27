@@ -12,11 +12,11 @@
 <!-- roadmap_table -->
 | Project | Progress | Status |
 | :--- | :--- | :--- |
-| [**Nanoo CDN**](https://cdn.nanoolabs.dev) | `85%` | `Polishing` |
-| [**Nanoo Webrings**](https://webrings.nanoolabs.dev) | `90%` | `Polishing` |
-| [**Nanoo Kaomoji**](https://github.com/nanoolabs/kaomoji) | `87%` | `Polishing` |
-| [**Nanoo CSS**](https://github.com/nanoolabs/css) | `100%` | `Stable` |
-| [**Nanoo OG**](https://github.com/nanoolabs/og) | `72%` | `Experimental` |
+| [**Nanoo CDN**](https://cdn.nanoolabs.dev) | `92%` | `Polishing` |
+| [**Nanoo Webrings**](https://webrings.nanoolabs.dev) | `14%` | `Development` |
+| [**Nanoo Kaomoji**](https://github.com/nanoolabs/packages/tree/main/packages/kaomoji) | `90%` | `Polishing` |
+| [**Nanoo CSS**](https://github.com/nanoolabs/packages/tree/main/packages/css) | `100%` | `Stable` |
+| [**Nanoo OG**](https://github.com/nanoolabs/packages/tree/main/packages/og) | `76%` | `Polishing` |
 <!-- roadmap_table_end -->
 
 ### Private Repositories [ ▨_▨ ]
