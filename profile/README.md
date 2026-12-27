@@ -2,10 +2,10 @@
 
 ### Current Stack [ ▣_▣ ]
 
-- **Frontend** `TS/JS (Astro)` `CSS (Tailwind, UnoCSS)`
+- **Frontend** `TS/JS (Astro/Svelte)` `CSS (Tailwind/UnoCSS)`
 - **Backend** `TS (Hono)`
 - **Databases** `SQLite (via Turso/libSQL)` `Redis`
-- **Infrastructure** `Cloudflare (Workers · Pages · Cache API)` `Backblaze B2` `Node.js (pnpm)` `GitHub Actions`
+- **Infrastructure** `Cloudflare (Workers/Cache API)` `S3 Storage` `Node.js (pnpm)` `GitHub Actions`
 
 ### Roadmap & Progress [ ▦_▦ ]
 
@@ -21,6 +21,6 @@
 
 ### Private Repositories [ ▨_▨ ]
 
-Repositories containing sensitive ecosystems and security key (`app`, `assets`, `nanoolabs`) are kept private to ensure system integrity. All core projects and experiments remain open-source
+Repositories containing sensitive ecosystems and security key (`apps`, `assets`, `nanoolabs`) are kept private to ensure system integrity. All core projects and experiments remain open-source
 
-[Twitter](https://x.com/nanoolabs) · [Instagram](https://instagram.com/nanoolabs) · [Email](mailto:hello@nanoolabs.dev)
+[Email](mailto:hello@nanoolabs.dev)
